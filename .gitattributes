@@ -1,0 +1,19 @@
+* text=auto
+* charset=utf-8
+
+*.py text eol=crlf
+*.md text eol=crlf
+*.txt text eol=crlf
+
+*.jpg binary
+*.png binary
+*.mp3 binary
+*.zip binary
+
+.idea/*    export-ignore
+.vscode/*   export-ignore
+*.iml      export-ignore
+*.log    export-ignore
+*.tmp    export-ignore
+*.bak    export-ignore
+
