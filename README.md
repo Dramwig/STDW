@@ -55,5 +55,4 @@ If you plan to modify or extend our method, we **highly recommend** using the pr
 
 ## Acknowledgments
 
-Our code is inspired by [DLOW](https://github.com/ETHRuiGong/DLOW) & [GOAT](https://github.com/uiuctml/GOAT).
-
+We thank the authors of the GOAT [official](https://github.com/uiuctml/GOAT).
